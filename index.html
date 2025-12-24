@@ -1,0 +1,12 @@
+<section class="image-upload-section no-print">
+    <h3>🖼️ استخراج النص من صورة وتلوينه</h3>
+    <div class="upload-controls">
+        <input type="file" id="imageInput" accept="image/*">
+        <button class="btn-ocr" onclick="processImage()">تحليل الصورة واستخراج النص 🔍</button>
+    </div>
+    <div id="ocrStatus" style="display:none; margin-top:10px; font-size:0.9rem; color:var(--primary);">
+        جاري معالجة الصورة... <span id="progress">0%</span>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
